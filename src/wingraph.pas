@@ -1331,7 +1331,7 @@ begin
 end;
 
 procedure InitGraph(var driver,mode:smallint; const title:shortstring); //<- main entry point
-var 
+var consTitle: shortstring;
     idThread : DWORD;
 begin
   grResult:=grOK;
